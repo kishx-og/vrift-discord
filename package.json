@@ -1,0 +1,11 @@
+{
+  "name": "vrift-discord",
+  "version": "1.0.0",
+  "description": "Experimental Discord VR presence utility",
+  "main": "bot.js",
+  "author": "PRF.OG",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": { "start": "node bot.js", "check": "node --check bot.js" },
+  "dependencies": { "discord.js": "^14.0.0", "ws": "^8.0.0", "dotenv": "^16.0.0" }
+}
